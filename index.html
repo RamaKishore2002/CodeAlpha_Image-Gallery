@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Photo Gallery</h2>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+            <div class="gallery-item nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Forest path">
+            </div>
+            <div class="gallery-item architecture">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Skyscraper">
+            </div>
+            <div class="gallery-item animals">
+                <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=600&q=80" alt="Cat">
+            </div>
+            <div class="gallery-item nature">
+                <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600&q=80" alt="Mountain landscape">
+            </div>
+            <div class="gallery-item architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600&q=80" alt="Bridge">
+            </div>
+            <div class="gallery-item animals">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600&q=80" alt="Dog">
+            </div>
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
